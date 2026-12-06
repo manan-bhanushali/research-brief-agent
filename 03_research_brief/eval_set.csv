@@ -1,0 +1,21 @@
+id,topic,verdict,sources_fetched,sentences_checked,citations_verified,latency_sec,validator_notes
+1,India Electric Vehicle Market 2026,Right,6,10,6,8.08,Passed all numeric-citation and URL-grounding checks.
+2,Indian AI & Data Science Hiring Trends 2026,Right,6,8,3,6.36,Passed all numeric-citation and URL-grounding checks.
+3,India Semiconductor Manufacturing Push,Right,6,8,3,5.63,Passed all numeric-citation and URL-grounding checks.
+4,India Quick Commerce Market Growth 2026,Right,6,9,5,8.41,Passed all numeric-citation and URL-grounding checks.
+5,India Renewable Energy Capacity Targets 2026,Right,6,9,7,6.26,Passed all numeric-citation and URL-grounding checks.
+6,Global Generative AI Enterprise Adoption 2026,Right,6,7,4,9.84,Passed all numeric-citation and URL-grounding checks.
+7,India Fintech & UPI Digital Payments 2026,Right,6,8,12,10.87,Passed all numeric-citation and URL-grounding checks.
+8,India Pharmaceutical Exports & CDMO Market 2026,Right,6,8,5,6.46,Passed all numeric-citation and URL-grounding checks.
+9,Global Data Center Power Demand 2026,Right,6,9,5,5.28,Passed all numeric-citation and URL-grounding checks.
+10,India Commercial Aviation Fleet Expansion 2026,Right,6,8,3,12.61,Passed all numeric-citation and URL-grounding checks.
+11,India SaaS Industry Revenue Outlook 2026,Right,6,9,4,6.98,Passed all numeric-citation and URL-grounding checks.
+12,Global Lithium-Ion Battery Supply Chain 2026,Wrong,6,0,0,9.02,"Sentence contains a number without an inline [Source](URL) link: 'The lithium-ion battery market in 2026 is defined by robust growth, technological innovation, and significant supply chain dynamics across electric vehicles and energy storage systems.'"
+13,India Affordable Housing & Real Estate 2026,Wrong,6,0,0,6.77,Cited URL is not in fetched DDGS results: 'https://realatic.com/blog/india-affordable-housing-market-weed-india-affordable-housing-market-2026/'
+14,India Solar Module Manufacturing Market 2026,Right,6,9,6,5.15,Passed all numeric-citation and URL-grounding checks.
+15,Global Cybersecurity Spending Forecast 2026,Right,6,9,4,11.4,Passed all numeric-citation and URL-grounding checks.
+16,India Telemedicine & Digital Health Market 2026,Right,6,9,5,11.48,Passed all numeric-citation and URL-grounding checks.
+17,India Defence Electronics Exports 2026,Right,6,9,8,11.04,Passed all numeric-citation and URL-grounding checks.
+18,Global Robotics & Warehouse Automation 2026,Right,6,9,6,7.49,Passed all numeric-citation and URL-grounding checks.
+19,India Specialty Chemicals Export Market 2026,Right,6,10,6,10.63,Passed all numeric-citation and URL-grounding checks.
+20,India Cloud Infrastructure Spending 2026,Right,6,8,4,5.43,Passed all numeric-citation and URL-grounding checks.
