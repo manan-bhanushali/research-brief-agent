@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-AGENT_PATH = PROJECT_ROOT / "03_research_brief" / "agent.py"
+AGENT_PATH = PROJECT_ROOT / "research_brief" / "agent.py"
 
 spec = importlib.util.spec_from_file_location("research_brief_agent", AGENT_PATH)
 assert spec and spec.loader

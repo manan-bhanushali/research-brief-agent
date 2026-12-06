@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import html
-import importlib
 import re
 import sys
 from pathlib import Path
@@ -17,7 +16,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-agent = importlib.import_module("03_research_brief.agent")
+from research_brief import agent  # noqa: E402
 
 SAMPLE_TOPICS = [
     "India EV Market 2026",

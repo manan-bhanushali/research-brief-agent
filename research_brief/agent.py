@@ -14,7 +14,7 @@ from ddgs import DDGS
 from ddgs.exceptions import DDGSException
 from pydantic import BaseModel, Field
 
-# Ensure project root is importable when executed directly as `python 03_research_brief/agent.py`.
+# Ensure project root is importable when executed directly as `python research_brief/agent.py`.
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
